@@ -5832,6 +5832,7 @@
     "activities/act15mini/level_act15mini_st07.txt",
     "activities/act19side/level_act19side_04_beg.txt",
     "activities/act19side/level_act19side_st01.txt",
+    "activities/act25side/level_act25side_01_beg.txt",
     "activities/act25side/level_act25side_03_beg.txt",
     "activities/act25side/level_act25side_07_beg.txt",
     "activities/act30side/level_act30side_03_end.txt",
@@ -12447,6 +12448,8 @@
     "activities/act31side/level_act31side_st01.txt",
     "activities/act31side/level_act31side_st02.txt",
     "activities/act31side/level_act31side_st03.txt",
+    "activities/act49side/level_act49side_10_end.txt",
+    "activities/act49side/level_act49side_11_end.txt",
     "obt/memory/story_grabds_1_1.txt",
     "obt/memory/story_shu_1_1.txt"
   ],
@@ -12555,7 +12558,8 @@
     "activities/act31side/level_act31side_st03.txt",
     "activities/act40side/level_act40side_03_end.txt",
     "activities/act40side/level_act40side_07_beg.txt",
-    "activities/act40side/level_act40side_09_end.txt"
+    "activities/act40side/level_act40side_09_end.txt",
+    "activities/act49side/level_act49side_11_end.txt"
   ],
   "avg_npc_1242_1": [
     "activities/act31side/level_act31side_04_beg.txt",
@@ -14584,6 +14588,9 @@
     "activities/act40side/level_act40side_st03.txt",
     "activities/act49side/level_act49side_02_beg.txt",
     "activities/act49side/level_act49side_03_beg.txt",
+    "activities/act49side/level_act49side_09_end.txt",
+    "activities/act49side/level_act49side_10_end.txt",
+    "activities/act49side/level_act49side_11_end.txt",
     "obt/memory/story_yu_1_1.txt"
   ],
   "avg_npc_1612_1": [
@@ -14608,7 +14615,8 @@
     "activities/act40side/level_act40side_01_end.txt",
     "activities/act40side/level_act40side_04_end.txt",
     "activities/act40side/level_act40side_06_beg.txt",
-    "activities/act40side/level_act40side_st02.txt"
+    "activities/act40side/level_act40side_st02.txt",
+    "activities/act49side/level_act49side_06_end.txt"
   ],
   "avg_npc_1617_1": [
     "activities/act40side/level_act40side_01_end.txt",
@@ -14648,7 +14656,8 @@
     "activities/act40side/level_act40side_07_end.txt",
     "activities/act40side/level_act40side_08_end.txt",
     "activities/act40side/level_act40side_09_beg.txt",
-    "activities/act49side/level_act49side_01_end.txt"
+    "activities/act49side/level_act49side_01_end.txt",
+    "activities/act49side/level_act49side_10_beg.txt"
   ],
   "avg_npc_1631_1": [
     "activities/act40side/level_act40side_03_beg.txt",
@@ -14692,7 +14701,10 @@
   "avg_npc_1239_1": [
     "activities/act31side/level_act31side_st03.txt",
     "activities/act40side/level_act40side_06_end.txt",
-    "activities/act40side/level_act40side_st01.txt"
+    "activities/act40side/level_act40side_st01.txt",
+    "activities/act49side/level_act49side_06_end.txt",
+    "activities/act49side/level_act49side_09_beg.txt",
+    "activities/act49side/level_act49side_11_end.txt"
   ],
   "avg_npc_1636_1": [
     "activities/act40side/level_act40side_04_beg.txt",
@@ -14703,7 +14715,11 @@
     "activities/act40side/level_act40side_07_beg.txt",
     "activities/act40side/level_act40side_07_end.txt",
     "activities/act40side/level_act40side_08_end.txt",
-    "activities/act49side/level_act49side_01_end.txt"
+    "activities/act49side/level_act49side_01_end.txt",
+    "activities/act49side/level_act49side_07_end.txt",
+    "activities/act49side/level_act49side_09_beg.txt",
+    "activities/act49side/level_act49side_10_beg.txt",
+    "activities/act49side/level_act49side_11_end.txt"
   ],
   "avg_npc_1633_1": [
     "activities/act40side/level_act40side_07_beg.txt",
@@ -14715,7 +14731,11 @@
     "activities/act40side/level_act40side_09_beg.txt"
   ],
   "avg_npc_1634_1": [
-    "activities/act40side/level_act40side_09_end.txt"
+    "activities/act40side/level_act40side_09_end.txt",
+    "activities/act49side/level_act49side_06_end.txt",
+    "activities/act49side/level_act49side_07_beg.txt",
+    "activities/act49side/level_act49side_09_beg.txt",
+    "activities/act49side/level_act49side_11_end.txt"
   ],
   "avg_npc_1645_1": [
     "activities/act40side/level_act40side_st02.txt",
@@ -16621,6 +16641,7 @@
     "obt/memory/story_iris_1_1.txt"
   ],
   "avg_npc_152": [
+    "activities/act56side/level_act56side_01_beg.txt",
     "activities/act7mini/level_act7mini_st03.txt",
     "obt/memory/story_bena_1_1.txt"
   ],
@@ -17962,7 +17983,8 @@
     "obt/main/level_st_15-01.txt",
     "obt/memory/story_branch_1_1.txt",
     "obt/memory/story_lava2_1_1.txt",
-    "obt/memory/story_nymph_1_1.txt"
+    "obt/memory/story_nymph_1_1.txt",
+    "obt/memory/story_renatu_1_1.txt"
   ],
   "avg_npc_1731_1": [
     "obt/main/level_main_17-06_beg.txt",
@@ -18120,7 +18142,8 @@
   "avg_349_chiave_1": [
     "obt/memory/story_broca_2_1.txt",
     "obt/memory/story_chiave_1_1.txt",
-    "obt/memory/story_erato_1_1.txt"
+    "obt/memory/story_erato_1_1.txt",
+    "obt/memory/story_windft_2_1.txt"
   ],
   "avg_356_broca_1": [
     "obt/memory/story_broca_2_1.txt"
@@ -18135,7 +18158,8 @@
   ],
   "avg_452_bstalk_1": [
     "obt/memory/story_bstalk_1_1.txt",
-    "obt/memory/story_ctable_1_1.txt"
+    "obt/memory/story_ctable_1_1.txt",
+    "obt/memory/story_ctable_2_1.txt"
   ],
   "avg_npc_605_1": [
     "obt/memory/story_bstalk_1_1.txt"
@@ -18187,7 +18211,8 @@
     "obt/memory/story_crow_1_1.txt"
   ],
   "avg_497_ctable_1": [
-    "obt/memory/story_ctable_1_1.txt"
+    "obt/memory/story_ctable_1_1.txt",
+    "obt/memory/story_ctable_2_1.txt"
   ],
   "avg_383_snsant_1": [
     "obt/memory/story_ctable_1_1.txt",
@@ -18301,7 +18326,8 @@
     "obt/memory/story_whispr_1_1.txt"
   ],
   "avg_491_humus_1": [
-    "obt/memory/story_humus_1_1.txt"
+    "obt/memory/story_humus_1_1.txt",
+    "obt/memory/story_windft_2_1.txt"
   ],
   "avg_134_ifrit_1": [
     "obt/memory/story_ifrit_1_1.txt"
@@ -18464,10 +18490,12 @@
     "obt/memory/story_vrdant_1_1.txt"
   ],
   "avg_007_closre_1": [
-    "obt/memory/story_weedy_1_1.txt"
+    "obt/memory/story_weedy_1_1.txt",
+    "obt/memory/story_windft_2_1.txt"
   ],
   "avg_433_windft_1": [
-    "obt/memory/story_windft_1_1.txt"
+    "obt/memory/story_windft_1_1.txt",
+    "obt/memory/story_windft_2_1.txt"
   ],
   "avg_445_wscoot_1": [
     "obt/memory/story_wscoot_1_1.txt"
@@ -20375,5 +20403,209 @@
   ],
   "avg_4246_dminon_1": [
     "obt/memory/story_dminon_1_1.txt"
+  ],
+  "avg_npc_2481_1": [
+    "activities/act56side/level_act56side_01_beg.txt",
+    "activities/act56side/level_act56side_02_end.txt",
+    "activities/act56side/level_act56side_03_beg.txt",
+    "activities/act56side/level_act56side_03_end.txt",
+    "activities/act56side/level_act56side_04_beg.txt",
+    "activities/act56side/level_act56side_04_end.txt",
+    "activities/act56side/level_act56side_05_beg.txt",
+    "activities/act56side/level_act56side_05_end.txt",
+    "activities/act56side/level_act56side_07_beg.txt",
+    "activities/act56side/level_act56side_07_end.txt",
+    "activities/act56side/level_act56side_08_beg.txt",
+    "activities/act56side/level_act56side_08_end.txt",
+    "activities/act56side/level_act56side_st01.txt",
+    "activities/act56side/level_act56side_st02.txt",
+    "activities/act56side/level_act56side_st03.txt"
+  ],
+  "avg_npc_2482_1": [
+    "activities/act56side/level_act56side_01_beg.txt",
+    "activities/act56side/level_act56side_02_end.txt",
+    "activities/act56side/level_act56side_03_beg.txt",
+    "activities/act56side/level_act56side_03_end.txt",
+    "activities/act56side/level_act56side_04_beg.txt",
+    "activities/act56side/level_act56side_04_end.txt",
+    "activities/act56side/level_act56side_05_beg.txt",
+    "activities/act56side/level_act56side_05_end.txt",
+    "activities/act56side/level_act56side_07_beg.txt",
+    "activities/act56side/level_act56side_07_end.txt",
+    "activities/act56side/level_act56side_08_beg.txt",
+    "activities/act56side/level_act56side_08_end.txt",
+    "activities/act56side/level_act56side_st01.txt",
+    "activities/act56side/level_act56side_st02.txt",
+    "activities/act56side/level_act56side_st03.txt"
+  ],
+  "avg_4152_morphs_1": [
+    "activities/act56side/level_act56side_01_beg.txt",
+    "activities/act56side/level_act56side_01_end.txt",
+    "activities/act56side/level_act56side_02_beg.txt",
+    "activities/act56side/level_act56side_02_end.txt",
+    "activities/act56side/level_act56side_03_beg.txt",
+    "activities/act56side/level_act56side_03_end.txt",
+    "activities/act56side/level_act56side_04_beg.txt",
+    "activities/act56side/level_act56side_04_end.txt",
+    "activities/act56side/level_act56side_05_beg.txt",
+    "activities/act56side/level_act56side_05_end.txt",
+    "activities/act56side/level_act56side_06_beg.txt",
+    "activities/act56side/level_act56side_06_end.txt",
+    "activities/act56side/level_act56side_07_beg.txt",
+    "activities/act56side/level_act56side_07_end.txt",
+    "activities/act56side/level_act56side_08_beg.txt",
+    "activities/act56side/level_act56side_08_end.txt",
+    "activities/act56side/level_act56side_st01.txt",
+    "activities/act56side/level_act56side_st02.txt",
+    "activities/act56side/level_act56side_st03.txt"
+  ],
+  "avg_npc_2480_1": [
+    "activities/act56side/level_act56side_01_beg.txt",
+    "activities/act56side/level_act56side_01_end.txt",
+    "activities/act56side/level_act56side_02_beg.txt",
+    "activities/act56side/level_act56side_02_end.txt",
+    "activities/act56side/level_act56side_03_beg.txt",
+    "activities/act56side/level_act56side_04_beg.txt",
+    "activities/act56side/level_act56side_04_end.txt",
+    "activities/act56side/level_act56side_05_beg.txt",
+    "activities/act56side/level_act56side_05_end.txt",
+    "activities/act56side/level_act56side_07_beg.txt",
+    "activities/act56side/level_act56side_07_end.txt",
+    "activities/act56side/level_act56side_08_beg.txt",
+    "activities/act56side/level_act56side_08_end.txt",
+    "activities/act56side/level_act56side_st01.txt",
+    "activities/act56side/level_act56side_st02.txt",
+    "activities/act56side/level_act56side_st03.txt"
+  ],
+  "avg_4240_roland_1": [
+    "activities/act56side/level_act56side_01_beg.txt",
+    "activities/act56side/level_act56side_02_beg.txt",
+    "activities/act56side/level_act56side_04_end.txt",
+    "activities/act56side/level_act56side_06_end.txt",
+    "activities/act56side/level_act56side_07_end.txt",
+    "activities/act56side/level_act56side_st03.txt"
+  ],
+  "avg_npc_2493_1": [
+    "activities/act56side/level_act56side_01_end.txt",
+    "activities/act56side/level_act56side_05_end.txt",
+    "activities/act56side/level_act56side_st01.txt"
+  ],
+  "avg_npc_2494_1": [
+    "activities/act56side/level_act56side_01_end.txt",
+    "activities/act56side/level_act56side_05_end.txt",
+    "activities/act56side/level_act56side_08_beg.txt"
+  ],
+  "avg_npc_2483_1": [
+    "activities/act56side/level_act56side_01_end.txt",
+    "activities/act56side/level_act56side_02_end.txt",
+    "activities/act56side/level_act56side_03_beg.txt",
+    "activities/act56side/level_act56side_03_end.txt",
+    "activities/act56side/level_act56side_04_beg.txt",
+    "activities/act56side/level_act56side_04_end.txt",
+    "activities/act56side/level_act56side_05_beg.txt",
+    "activities/act56side/level_act56side_08_beg.txt",
+    "activities/act56side/level_act56side_08_end.txt",
+    "activities/act56side/level_act56side_st01.txt"
+  ],
+  "avg_npc_2488_1": [
+    "activities/act56side/level_act56side_01_end.txt",
+    "activities/act56side/level_act56side_05_beg.txt",
+    "activities/act56side/level_act56side_08_beg.txt"
+  ],
+  "avg_npc_2487_1": [
+    "activities/act56side/level_act56side_01_end.txt",
+    "activities/act56side/level_act56side_02_end.txt",
+    "activities/act56side/level_act56side_05_beg.txt",
+    "activities/act56side/level_act56side_08_beg.txt",
+    "activities/act56side/level_act56side_st01.txt"
+  ],
+  "avg_npc_2479_1": [
+    "activities/act56side/level_act56side_01_end.txt",
+    "activities/act56side/level_act56side_05_beg.txt",
+    "activities/act56side/level_act56side_05_end.txt",
+    "activities/act56side/level_act56side_08_beg.txt",
+    "activities/act56side/level_act56side_08_end.txt",
+    "activities/act56side/level_act56side_st01.txt",
+    "activities/act56side/level_act56side_st02.txt"
+  ],
+  "avg_npc_2486_1": [
+    "activities/act56side/level_act56side_02_beg.txt",
+    "activities/act56side/level_act56side_04_end.txt",
+    "activities/act56side/level_act56side_08_beg.txt",
+    "activities/act56side/level_act56side_st03.txt"
+  ],
+  "avg_npc_2489_1": [
+    "activities/act56side/level_act56side_02_end.txt",
+    "activities/act56side/level_act56side_05_end.txt",
+    "activities/act56side/level_act56side_08_beg.txt",
+    "activities/act56side/level_act56side_st01.txt"
+  ],
+  "avg_npc_2497_1": [
+    "activities/act56side/level_act56side_02_end.txt",
+    "activities/act56side/level_act56side_05_beg.txt",
+    "activities/act56side/level_act56side_05_end.txt",
+    "activities/act56side/level_act56side_08_beg.txt"
+  ],
+  "avg_npc_2485_1": [
+    "activities/act56side/level_act56side_02_end.txt",
+    "activities/act56side/level_act56side_03_beg.txt",
+    "activities/act56side/level_act56side_03_end.txt",
+    "activities/act56side/level_act56side_04_end.txt",
+    "activities/act56side/level_act56side_05_end.txt",
+    "activities/act56side/level_act56side_07_end.txt"
+  ],
+  "avg_npc_2496_1": [
+    "activities/act56side/level_act56side_03_beg.txt",
+    "activities/act56side/level_act56side_04_end.txt",
+    "activities/act56side/level_act56side_05_end.txt",
+    "activities/act56side/level_act56side_st01.txt",
+    "activities/act56side/level_act56side_st03.txt"
+  ],
+  "avg_npc_2484_1": [
+    "activities/act56side/level_act56side_03_end.txt",
+    "activities/act56side/level_act56side_08_end.txt"
+  ],
+  "avg_npc_2492_1": [
+    "activities/act56side/level_act56side_03_end.txt",
+    "activities/act56side/level_act56side_04_end.txt",
+    "activities/act56side/level_act56side_06_beg.txt",
+    "activities/act56side/level_act56side_07_beg.txt",
+    "activities/act56side/level_act56side_08_beg.txt",
+    "activities/act56side/level_act56side_08_end.txt",
+    "activities/act56side/level_act56side_st02.txt",
+    "activities/act56side/level_act56side_st03.txt"
+  ],
+  "avg_4241_renatu_1": [
+    "activities/act56side/level_act56side_03_end.txt",
+    "activities/act56side/level_act56side_04_end.txt",
+    "activities/act56side/level_act56side_05_end.txt",
+    "activities/act56side/level_act56side_06_beg.txt",
+    "activities/act56side/level_act56side_07_beg.txt",
+    "activities/act56side/level_act56side_07_end.txt",
+    "activities/act56side/level_act56side_08_beg.txt",
+    "activities/act56side/level_act56side_08_end.txt",
+    "activities/act56side/level_act56side_st02.txt"
+  ],
+  "avg_npc_2500_1": [
+    "activities/act56side/level_act56side_04_end.txt"
+  ],
+  "avg_npc_2491_1": [
+    "activities/act56side/level_act56side_05_end.txt",
+    "activities/act56side/level_act56side_06_beg.txt",
+    "activities/act56side/level_act56side_07_end.txt",
+    "activities/act56side/level_act56side_08_beg.txt"
+  ],
+  "avg_npc_2499_1": [
+    "activities/act56side/level_act56side_06_end.txt"
+  ],
+  "avg_npc_2501_1": [
+    "activities/act56side/level_act56side_07_beg.txt"
+  ],
+  "avg_npc_2490_1": [
+    "activities/act56side/level_act56side_08_beg.txt"
+  ],
+  "avg_npc_2495_1": [
+    "activities/act56side/level_act56side_st02.txt",
+    "activities/act56side/level_act56side_st03.txt"
   ]
 }

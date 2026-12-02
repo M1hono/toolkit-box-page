@@ -22918,5 +22918,205 @@
     ],
     "charType": "npc",
     "dialogCount": 0
+  },
+  "avg_npc_2481_1": {
+    "charId": "avg_npc_2481_1",
+    "validVariants": [
+      "avg_npc_2481_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2482_1": {
+    "charId": "avg_npc_2482_1",
+    "validVariants": [
+      "avg_npc_2482_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_4152_morphs_1": {
+    "charId": "avg_4152_morphs_1",
+    "validVariants": [
+      "avg_4152_morphs_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2480_1": {
+    "charId": "avg_npc_2480_1",
+    "validVariants": [
+      "avg_npc_2480_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_4240_roland_1": {
+    "charId": "avg_4240_roland_1",
+    "validVariants": [
+      "avg_4240_roland_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2493_1": {
+    "charId": "avg_npc_2493_1",
+    "validVariants": [
+      "avg_npc_2493_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2494_1": {
+    "charId": "avg_npc_2494_1",
+    "validVariants": [
+      "avg_npc_2494_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2483_1": {
+    "charId": "avg_npc_2483_1",
+    "validVariants": [
+      "avg_npc_2483_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2488_1": {
+    "charId": "avg_npc_2488_1",
+    "validVariants": [
+      "avg_npc_2488_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2487_1": {
+    "charId": "avg_npc_2487_1",
+    "validVariants": [
+      "avg_npc_2487_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2479_1": {
+    "charId": "avg_npc_2479_1",
+    "validVariants": [
+      "avg_npc_2479_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2486_1": {
+    "charId": "avg_npc_2486_1",
+    "validVariants": [
+      "avg_npc_2486_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2489_1": {
+    "charId": "avg_npc_2489_1",
+    "validVariants": [
+      "avg_npc_2489_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2497_1": {
+    "charId": "avg_npc_2497_1",
+    "validVariants": [
+      "avg_npc_2497_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2485_1": {
+    "charId": "avg_npc_2485_1",
+    "validVariants": [
+      "avg_npc_2485_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2496_1": {
+    "charId": "avg_npc_2496_1",
+    "validVariants": [
+      "avg_npc_2496_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2484_1": {
+    "charId": "avg_npc_2484_1",
+    "validVariants": [
+      "avg_npc_2484_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2492_1": {
+    "charId": "avg_npc_2492_1",
+    "validVariants": [
+      "avg_npc_2492_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_4241_renatu_1": {
+    "charId": "avg_4241_renatu_1",
+    "validVariants": [
+      "avg_4241_renatu_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2500_1": {
+    "charId": "avg_npc_2500_1",
+    "validVariants": [
+      "avg_npc_2500_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2491_1": {
+    "charId": "avg_npc_2491_1",
+    "validVariants": [
+      "avg_npc_2491_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2499_1": {
+    "charId": "avg_npc_2499_1",
+    "validVariants": [
+      "avg_npc_2499_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2501_1": {
+    "charId": "avg_npc_2501_1",
+    "validVariants": [
+      "avg_npc_2501_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2490_1": {
+    "charId": "avg_npc_2490_1",
+    "validVariants": [
+      "avg_npc_2490_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
+  },
+  "avg_npc_2495_1": {
+    "charId": "avg_npc_2495_1",
+    "validVariants": [
+      "avg_npc_2495_1#1$1"
+    ],
+    "charType": "npc",
+    "dialogCount": 0
   }
 }
