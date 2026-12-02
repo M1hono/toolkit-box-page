@@ -400,5 +400,10 @@
     "status": "skipped",
     "timestamp": 1793504256925,
     "reason": "404"
+  },
+  "arknights/banners/act56side.png": {
+    "status": "skipped",
+    "timestamp": 1796239796589,
+    "reason": "404"
   }
 }
