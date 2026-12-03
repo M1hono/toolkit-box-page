@@ -42823,6 +42823,56 @@
       }
     }
   },
+  "2801200": {
+    "id": 2801200,
+    "collectionNo": 459,
+    "name": "所罗门",
+    "ruby": "所罗门",
+    "className": "pretender",
+    "rarity": 5,
+    "imageData": {
+      "charaFigures": {
+        "ascension": {
+          "1": "https://static.atlasacademy.io/CN/CharaFigure/28012000/28012000_merged.png",
+          "2": "https://static.atlasacademy.io/CN/CharaFigure/28012001/28012001_merged.png",
+          "3": "https://static.atlasacademy.io/CN/CharaFigure/28012002/28012002_merged.png"
+        },
+        "costume": {},
+        "story": {}
+      },
+      "faceCoordinates": {
+        "28012000": {
+          "id": 28012000,
+          "faceX": 377,
+          "faceY": 152,
+          "scale": 1
+        },
+        "28012001": {
+          "id": 28012001,
+          "faceX": 377,
+          "faceY": 152,
+          "scale": 1
+        },
+        "28012002": {
+          "id": 28012002,
+          "faceX": 377,
+          "faceY": 152,
+          "scale": 1
+        }
+      }
+    },
+    "extraAssets": {
+      "charaFigure": {
+        "ascension": {
+          "1": "https://static.atlasacademy.io/CN/CharaFigure/28012000/28012000_merged.png",
+          "2": "https://static.atlasacademy.io/CN/CharaFigure/28012001/28012001_merged.png",
+          "3": "https://static.atlasacademy.io/CN/CharaFigure/28012002/28012002_merged.png"
+        },
+        "costume": {},
+        "story": {}
+      }
+    }
+  },
   "3300100": {
     "id": 3300100,
     "collectionNo": 377,
