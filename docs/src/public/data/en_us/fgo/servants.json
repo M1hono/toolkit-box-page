@@ -18293,6 +18293,12 @@
           "faceX": 384,
           "faceY": 179,
           "scale": 1
+        },
+        "1098315200": {
+          "id": 1098315200,
+          "faceX": 379,
+          "faceY": 169,
+          "scale": 1
         }
       }
     },
@@ -30379,6 +30385,90 @@
       }
     }
   },
+  "705000": {
+    "id": 705000,
+    "collectionNo": 429,
+    "name": "Louhi",
+    "ruby": "Louhi",
+    "className": "berserker",
+    "rarity": 5,
+    "imageData": {
+      "charaFigures": {
+        "ascension": {
+          "1": "https://static.atlasacademy.io/NA/CharaFigure/7050000/7050000_merged.png",
+          "2": "https://static.atlasacademy.io/NA/CharaFigure/7050001/7050001_merged.png",
+          "3": "https://static.atlasacademy.io/NA/CharaFigure/7050002/7050002_merged.png"
+        },
+        "costume": {},
+        "story": {
+          "1098310200": "https://static.atlasacademy.io/NA/CharaFigure/1098310200/1098310200_merged.png",
+          "1098310300": "https://static.atlasacademy.io/NA/CharaFigure/1098310300/1098310300_merged.png",
+          "1098310310": "https://static.atlasacademy.io/NA/CharaFigure/1098310310/1098310310_merged.png",
+          "1098316200": "https://static.atlasacademy.io/NA/CharaFigure/1098316200/1098316200_merged.png"
+        }
+      },
+      "faceCoordinates": {
+        "7050000": {
+          "id": 7050000,
+          "faceX": 382,
+          "faceY": 164,
+          "scale": 1
+        },
+        "7050001": {
+          "id": 7050001,
+          "faceX": 381,
+          "faceY": 163,
+          "scale": 1
+        },
+        "7050002": {
+          "id": 7050002,
+          "faceX": 887,
+          "faceY": 152,
+          "scale": 1
+        },
+        "1098310200": {
+          "id": 1098310200,
+          "faceX": 396,
+          "faceY": 170,
+          "scale": 1
+        },
+        "1098310300": {
+          "id": 1098310300,
+          "faceX": 384,
+          "faceY": 165,
+          "scale": 1
+        },
+        "1098310310": {
+          "id": 1098310310,
+          "faceX": 383,
+          "faceY": 146,
+          "scale": 1
+        },
+        "1098316200": {
+          "id": 1098316200,
+          "faceX": 382,
+          "faceY": 200,
+          "scale": 1
+        }
+      }
+    },
+    "extraAssets": {
+      "charaFigure": {
+        "ascension": {
+          "1": "https://static.atlasacademy.io/NA/CharaFigure/7050000/7050000_merged.png",
+          "2": "https://static.atlasacademy.io/NA/CharaFigure/7050001/7050001_merged.png",
+          "3": "https://static.atlasacademy.io/NA/CharaFigure/7050002/7050002_merged.png"
+        },
+        "costume": {},
+        "story": {
+          "1098310200": "https://static.atlasacademy.io/NA/CharaFigure/1098310200/1098310200_merged.png",
+          "1098310300": "https://static.atlasacademy.io/NA/CharaFigure/1098310300/1098310300_merged.png",
+          "1098310310": "https://static.atlasacademy.io/NA/CharaFigure/1098310310/1098310310_merged.png",
+          "1098316200": "https://static.atlasacademy.io/NA/CharaFigure/1098316200/1098316200_merged.png"
+        }
+      }
+    }
+  },
   "800100": {
     "id": 800100,
     "collectionNo": 1,
@@ -30960,6 +31050,12 @@
           "id": 1098296210,
           "faceX": 0,
           "faceY": 0,
+          "scale": 1
+        },
+        "1098310700": {
+          "id": 1098310700,
+          "faceX": 366,
+          "faceY": 206,
           "scale": 1
         }
       }
@@ -32954,6 +33050,12 @@
           "id": 98113700,
           "faceX": 377,
           "faceY": 192,
+          "scale": 1
+        },
+        "1098315300": {
+          "id": 1098315300,
+          "faceX": 366,
+          "faceY": 141,
           "scale": 1
         }
       }
@@ -39865,6 +39967,66 @@
           "1098293920": "https://static.atlasacademy.io/NA/CharaFigure/1098293920/1098293920_merged.png",
           "1098294100": "https://static.atlasacademy.io/NA/CharaFigure/1098294100/1098294100_merged.png",
           "1098363000": "https://static.atlasacademy.io/NA/CharaFigure/1098363000/1098363000_merged.png"
+        }
+      }
+    }
+  },
+  "2800800": {
+    "id": 2800800,
+    "collectionNo": 430,
+    "name": "Abigail Williams (Santa)",
+    "ruby": "Abigail Williams (Santa)",
+    "className": "pretender",
+    "rarity": 4,
+    "imageData": {
+      "charaFigures": {
+        "ascension": {
+          "1": "https://static.atlasacademy.io/NA/CharaFigure/28008000/28008000_merged.png",
+          "2": "https://static.atlasacademy.io/NA/CharaFigure/28008001/28008001_merged.png",
+          "3": "https://static.atlasacademy.io/NA/CharaFigure/28008002/28008002_merged.png"
+        },
+        "costume": {},
+        "story": {
+          "1098310400": "https://static.atlasacademy.io/NA/CharaFigure/1098310400/1098310400_merged.png"
+        }
+      },
+      "faceCoordinates": {
+        "28008000": {
+          "id": 28008000,
+          "faceX": 879,
+          "faceY": 131,
+          "scale": 1
+        },
+        "28008001": {
+          "id": 28008001,
+          "faceX": 879,
+          "faceY": 131,
+          "scale": 1
+        },
+        "28008002": {
+          "id": 28008002,
+          "faceX": 879,
+          "faceY": 131,
+          "scale": 1
+        },
+        "1098310400": {
+          "id": 1098310400,
+          "faceX": 879,
+          "faceY": 131,
+          "scale": 1
+        }
+      }
+    },
+    "extraAssets": {
+      "charaFigure": {
+        "ascension": {
+          "1": "https://static.atlasacademy.io/NA/CharaFigure/28008000/28008000_merged.png",
+          "2": "https://static.atlasacademy.io/NA/CharaFigure/28008001/28008001_merged.png",
+          "3": "https://static.atlasacademy.io/NA/CharaFigure/28008002/28008002_merged.png"
+        },
+        "costume": {},
+        "story": {
+          "1098310400": "https://static.atlasacademy.io/NA/CharaFigure/1098310400/1098310400_merged.png"
         }
       }
     }

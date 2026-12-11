@@ -4662,6 +4662,20 @@
     ]
   },
   {
+    "id": 705000,
+    "name": "Louhi",
+    "originalName": "Louhi",
+    "ruby": "Louhi",
+    "className": "berserker",
+    "rarity": 5,
+    "searchTerms": [
+      "louhi",
+      "louhi",
+      "louhi",
+      "berserker"
+    ]
+  },
+  {
     "id": 800100,
     "name": "Mash Kyrielight",
     "originalName": "Mash Kyrielight",
@@ -5862,6 +5876,20 @@
       "alessandro di cagliostro",
       "alessandro di cagliostro",
       "alessandro di cagliostro",
+      "pretender"
+    ]
+  },
+  {
+    "id": 2800800,
+    "name": "Abigail Williams (Santa)",
+    "originalName": "Abigail Williams (Santa)",
+    "ruby": "Abigail Williams (Santa)",
+    "className": "pretender",
+    "rarity": 4,
+    "searchTerms": [
+      "abigail williams (santa)",
+      "abigail williams (santa)",
+      "abigail williams (santa)",
       "pretender"
     ]
   },
