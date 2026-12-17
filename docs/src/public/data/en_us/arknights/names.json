@@ -50,6 +50,7 @@
       "Menacing Man",
       "Boorish Man",
       "Lu the Middle",
+      "Hesitant Mercenary",
       "Caravan Guard",
       "Rusthammer Warrior",
       "Rusthammer Warriors",
@@ -70,6 +71,8 @@
       "Explorer A",
       "Explorer B",
       "Mercenary B",
+      "Joyful Ameeri Army Soldier",
+      "Timid Ameeri Army Soldier",
       "Young Mercenary",
       "Bounty Hunter On Watch",
       "Strong Bounter Hunter",
@@ -98,6 +101,7 @@
       "Menacing Man",
       "Boorish Man",
       "Lu the Middle",
+      "Hesitant Mercenary",
       "Caravan Guard",
       "Rusthammer Warrior",
       "Rusthammer Warriors",
@@ -118,6 +122,8 @@
       "Explorer A",
       "Explorer B",
       "Mercenary B",
+      "Joyful Ameeri Army Soldier",
+      "Timid Ameeri Army Soldier",
       "Young Mercenary",
       "Bounty Hunter On Watch",
       "Strong Bounter Hunter",
@@ -178,6 +184,9 @@
       "Black Market Brawler",
       "Survivor A",
       "Diminutive Mercenary",
+      "Perplexed Ameeri Army Soldier",
+      "Excited Ameeri Army Soldier",
+      "Panicking Ameeri Army Soldier",
       "Cruel Bounty Hunter",
       "Chatty Bounty Hunter",
       "Sullen Bounty Hunter",
@@ -229,6 +238,9 @@
       "Black Market Brawler",
       "Survivor A",
       "Diminutive Mercenary",
+      "Perplexed Ameeri Army Soldier",
+      "Excited Ameeri Army Soldier",
+      "Panicking Ameeri Army Soldier",
       "Cruel Bounty Hunter",
       "Chatty Bounty Hunter",
       "Sullen Bounty Hunter",
@@ -251,6 +263,9 @@
       "Villager",
       "James the Worker",
       "Elderly Villager",
+      "Piura",
+      "Tired Soldier",
+      "Marcin",
       "Panic-stricken Shop Proprietor",
       "Elderly Worker",
       "Ordinary Infected B",
@@ -288,6 +303,9 @@
       "Villager",
       "James the Worker",
       "Elderly Villager",
+      "Piura",
+      "Tired Soldier",
+      "Marcin",
       "Panic-stricken Shop Proprietor",
       "Elderly Worker",
       "Ordinary Infected B",
@@ -753,10 +771,12 @@
   },
   "char_130_doberm_ex": {
     "speakerNames": [
-      "Dobermann"
+      "Dobermann",
+      "Custodian"
     ],
     "searchNames": [
-      "Dobermann"
+      "Dobermann",
+      "Custodian"
     ],
     "displayName": "Dobermann"
   },
@@ -840,6 +860,7 @@
       "Sinister Refugee",
       "Rhodes Island Messenger",
       "Charlie the Sproglet",
+      "Citizen B",
       "Lazy Community Resident",
       "Community Electrician",
       "Auctioning Sailor",
@@ -874,6 +895,7 @@
       "Sinister Refugee",
       "Rhodes Island Messenger",
       "Charlie the Sproglet",
+      "Citizen B",
       "Lazy Community Resident",
       "Community Electrician",
       "Auctioning Sailor",
@@ -1317,6 +1339,7 @@
       "Noble Man",
       "Columbian Magnate",
       "Pretentious Man",
+      "Columbian Businessman",
       "Hughes",
       "Adulating Noble",
       "Bankrupt Merchant",
@@ -1356,6 +1379,7 @@
       "Noble Man",
       "Columbian Magnate",
       "Pretentious Man",
+      "Columbian Businessman",
       "Hughes",
       "Adulating Noble",
       "Bankrupt Merchant",
@@ -1493,6 +1517,7 @@
       "Merchant",
       "General Storekeeper",
       "Pasty-faced Gravedigger",
+      "Numb Man",
       "Caravan Trader",
       "Ordinary Infected A",
       "Fast Food Joint Owner",
@@ -1526,6 +1551,7 @@
       "Merchant",
       "General Storekeeper",
       "Pasty-faced Gravedigger",
+      "Numb Man",
       "Caravan Trader",
       "Ordinary Infected A",
       "Fast Food Joint Owner",
@@ -2692,6 +2718,7 @@
       "Secretary",
       "Auditor",
       "Kazimierzian Representative",
+      "Coalition Government Representative",
       "Witness",
       "Snobby Official",
       "Researcher",
@@ -2735,6 +2762,7 @@
       "Secretary",
       "Auditor",
       "Kazimierzian Representative",
+      "Coalition Government Representative",
       "Witness",
       "Snobby Official",
       "Researcher",
@@ -2988,6 +3016,8 @@
       "Worker",
       "Pondering Follower",
       "Weary-eyed Gravedigger",
+      "Frightened Passenger",
+      "Citizen A",
       "Tired Worker",
       "Spirited Worker",
       "Discouraged Worker",
@@ -3022,6 +3052,8 @@
       "Worker",
       "Pondering Follower",
       "Weary-eyed Gravedigger",
+      "Frightened Passenger",
+      "Citizen A",
       "Tired Worker",
       "Spirited Worker",
       "Discouraged Worker",
@@ -3245,7 +3277,8 @@
       "Sargon Villager",
       "Black Market Resident",
       "Frank Archosauria",
-      "Stout Villager"
+      "Stout Villager",
+      "Tribeswoman"
     ],
     "searchNames": [
       "Archosauria",
@@ -3253,7 +3286,8 @@
       "Sargon Villager",
       "Black Market Resident",
       "Frank Archosauria",
-      "Stout Villager"
+      "Stout Villager",
+      "Tribeswoman"
     ],
     "displayName": "Archosauria"
   },
@@ -3514,6 +3548,7 @@
       "Stoic-Looking Noble",
       "Nitpicking Critic",
       "Calm Noble",
+      "Wavering Warlord",
       "Musician",
       "Older Noble",
       "Urtican Subject?",
@@ -3532,6 +3567,7 @@
       "Stoic-Looking Noble",
       "Nitpicking Critic",
       "Calm Noble",
+      "Wavering Warlord",
       "Musician",
       "Older Noble",
       "Urtican Subject?",
@@ -3698,6 +3734,7 @@
       "Male & Female Tourist",
       "Startled Male Tourist",
       "Terrified Male Tourist",
+      "Male Civilian",
       "Sly Stranger",
       "Arrogant Youth",
       "Tourist",
@@ -3715,6 +3752,7 @@
       "Male & Female Tourist",
       "Startled Male Tourist",
       "Terrified Male Tourist",
+      "Male Civilian",
       "Sly Stranger",
       "Arrogant Youth",
       "Tourist",
@@ -3732,6 +3770,8 @@
       "Excited Female Tourist",
       "Startled Female Tourist",
       "Terrified Female Tourist",
+      "Female Civilian",
+      "Terrified Civilian",
       "Excited Tourist",
       "Waitress"
     ],
@@ -3741,6 +3781,8 @@
       "Excited Female Tourist",
       "Startled Female Tourist",
       "Terrified Female Tourist",
+      "Female Civilian",
+      "Terrified Civilian",
       "Excited Tourist",
       "Waitress"
     ],
@@ -3969,6 +4011,8 @@
       "Quick-witted Pancho Subordinate",
       "Alert Pancho Subordinate",
       "Captain's Subordinate",
+      "Tacito",
+      "Tacito and Barrow",
       "Bulky Soldier",
       "Shrewd Soldier",
       "Bolívarian Serviceman A",
@@ -3979,6 +4023,8 @@
       "Quick-witted Pancho Subordinate",
       "Alert Pancho Subordinate",
       "Captain's Subordinate",
+      "Tacito",
+      "Tacito and Barrow",
       "Bulky Soldier",
       "Shrewd Soldier",
       "Bolívarian Serviceman A",
@@ -6311,6 +6357,7 @@
       "Ursus Caravan Member",
       "Ursus Villager",
       "Assistant",
+      "Jose",
       "Ursus Farmer",
       "Reunion Member",
       "Senile Old Man",
@@ -6333,6 +6380,7 @@
       "Ursus Caravan Member",
       "Ursus Villager",
       "Assistant",
+      "Jose",
       "Ursus Farmer",
       "Reunion Member",
       "Senile Old Man",
@@ -6492,6 +6540,7 @@
     "speakerNames": [
       "Suspicious Liberi",
       "Drunkard",
+      "Columbian Vendor",
       "Frivolous Columbian",
       "Cheerful Columbian",
       "Reporter B",
@@ -6516,6 +6565,7 @@
     "searchNames": [
       "Suspicious Liberi",
       "Drunkard",
+      "Columbian Vendor",
       "Frivolous Columbian",
       "Cheerful Columbian",
       "Reporter B",
@@ -7593,6 +7643,11 @@
       "Wary Villager",
       "Impatient Villager",
       "Sargonian",
+      "Hungry Refugee",
+      "Timid Refugee",
+      "Anxious Villager",
+      "Worried Villager",
+      "Relieved Villager",
       "Mayor",
       "Sargonian Janissary"
     ],
@@ -7607,6 +7662,11 @@
       "Wary Villager",
       "Impatient Villager",
       "Sargonian",
+      "Hungry Refugee",
+      "Timid Refugee",
+      "Anxious Villager",
+      "Worried Villager",
+      "Relieved Villager",
       "Mayor",
       "Sargonian Janissary"
     ],
@@ -7738,6 +7798,8 @@
       "Swept-Up Trader",
       "Swept-Up Trader?",
       "Mayor",
+      "Escaping Refugee",
+      "Joyful Villager",
       "Arrogant Merchant",
       "Soldier",
       "Vengeful Merchant",
@@ -7752,6 +7814,8 @@
       "Swept-Up Trader",
       "Swept-Up Trader?",
       "Mayor",
+      "Escaping Refugee",
+      "Joyful Villager",
       "Arrogant Merchant",
       "Soldier",
       "Vengeful Merchant",
@@ -7782,6 +7846,8 @@
       "Savra Girl",
       "Aisha",
       "Telara",
+      "Chief",
+      "Tribespeople",
       "Grimed Woman",
       "Anum"
     ],
@@ -7797,6 +7863,8 @@
       "Savra Girl",
       "Aisha",
       "Telara",
+      "Chief",
+      "Tribespeople",
       "Grimed Woman",
       "Anum"
     ],
@@ -9234,6 +9302,7 @@
   "avg_npc_418_1": {
     "speakerNames": [
       "Panicked Woman",
+      "Plantation Worker",
       "Earl's Attendant",
       "Exemplar Nurse",
       "Sanatorium Patient",
@@ -9259,6 +9328,7 @@
     ],
     "searchNames": [
       "Panicked Woman",
+      "Plantation Worker",
       "Earl's Attendant",
       "Exemplar Nurse",
       "Sanatorium Patient",
@@ -9681,10 +9751,12 @@
   "avg_1036_fang2_1": {
     "speakerNames": [
       "Fang",
+      "Lucia",
       "Closure"
     ],
     "searchNames": [
       "Fang",
+      "Lucia",
       "Closure"
     ],
     "displayName": "Fang"
@@ -9818,11 +9890,13 @@
   "avg_npc_1663_1": {
     "speakerNames": [
       "Mysterious Man",
-      "Paryaqaqa"
+      "Paryaqaqa",
+      "Independent Explorer?"
     ],
     "searchNames": [
       "Mysterious Man",
-      "Paryaqaqa"
+      "Paryaqaqa",
+      "Independent Explorer?"
     ],
     "displayName": "Mysterious Man"
   },
@@ -9959,6 +10033,7 @@
       "Logistics Operator",
       "Meticulous Operator",
       "Dr. Li",
+      "Office Operator",
       "Rhodes Island Operator"
     ],
     "searchNames": [
@@ -9973,6 +10048,7 @@
       "Logistics Operator",
       "Meticulous Operator",
       "Dr. Li",
+      "Office Operator",
       "Rhodes Island Operator"
     ],
     "displayName": "Andante"
@@ -12916,6 +12992,7 @@
   },
   "avg_npc_1042_1": {
     "speakerNames": [
+      "Carmelo",
       "Anxious Man",
       "Irritable Woman",
       "Unhappy-looking Resident",
@@ -12925,6 +13002,7 @@
       "Relaxed Assassin"
     ],
     "searchNames": [
+      "Carmelo",
       "Anxious Man",
       "Irritable Woman",
       "Unhappy-looking Resident",
@@ -12933,7 +13011,7 @@
       "Perro",
       "Relaxed Assassin"
     ],
-    "displayName": "Anxious Man"
+    "displayName": "Carmelo"
   },
   "avg_npc_1043_1": {
     "speakerNames": [
@@ -13877,6 +13955,7 @@
   },
   "avg_npc_1271_1": {
     "speakerNames": [
+      "Apathetic Soldier",
       "Commanding Officer",
       "Bewildered Soldier",
       "Alert Soldier",
@@ -13884,13 +13963,14 @@
       "Obsequious Soldier"
     ],
     "searchNames": [
+      "Apathetic Soldier",
       "Commanding Officer",
       "Bewildered Soldier",
       "Alert Soldier",
       "Officer's Subordinate",
       "Obsequious Soldier"
     ],
-    "displayName": "Commanding Officer"
+    "displayName": "Apathetic Soldier"
   },
   "avg_npc_1210_1": {
     "speakerNames": [
@@ -14080,12 +14160,14 @@
   },
   "avg_npc_1216_1": {
     "speakerNames": [
+      "Coalition Army Officer",
       "Armed Soldier"
     ],
     "searchNames": [
+      "Coalition Army Officer",
       "Armed Soldier"
     ],
-    "displayName": "Armed Soldier"
+    "displayName": "Coalition Army Officer"
   },
   "avg_npc_093": {
     "speakerNames": [
@@ -14102,6 +14184,9 @@
       "Ursus Civilian",
       "Woman",
       "Sani",
+      "Lucina",
+      "'Lucina'",
+      "Servant",
       "Button Shop Tailor"
     ],
     "searchNames": [
@@ -14118,6 +14203,9 @@
       "Ursus Civilian",
       "Woman",
       "Sani",
+      "Lucina",
+      "'Lucina'",
+      "Servant",
       "Button Shop Tailor"
     ],
     "displayName": "Elderly Woman"
@@ -14966,6 +15054,8 @@
   "avg_npc_1256_1": {
     "speakerNames": [
       "Dazed Businessman",
+      "Columbian Businessman A",
+      "Agitated Plantation Owner",
       "Bejeweled Man",
       "Flustered Clerk",
       "Excited Merchant",
@@ -14974,6 +15064,8 @@
     ],
     "searchNames": [
       "Dazed Businessman",
+      "Columbian Businessman A",
+      "Agitated Plantation Owner",
       "Bejeweled Man",
       "Flustered Clerk",
       "Excited Merchant",
@@ -15433,18 +15525,20 @@
   },
   "avg_npc_1259_1": {
     "speakerNames": [
+      "DOD Investigator",
       "Unperturbed Official",
       "Tired Staff",
       "Manager",
       "Glorious Shield Spokesman"
     ],
     "searchNames": [
+      "DOD Investigator",
       "Unperturbed Official",
       "Tired Staff",
       "Manager",
       "Glorious Shield Spokesman"
     ],
-    "displayName": "Unperturbed Official"
+    "displayName": "DOD Investigator"
   },
   "avg_npc_1333_1": {
     "speakerNames": [
@@ -16999,6 +17093,9 @@
       "Decrepit Old Man",
       "Martin Barn",
       "Ian",
+      "Mountain Folk",
+      "Humble Old Man",
+      "Custodian",
       "Silent Old Man",
       "Anxious Old Man",
       "Old Clerk",
@@ -17008,6 +17105,9 @@
       "Decrepit Old Man",
       "Martin Barn",
       "Ian",
+      "Mountain Folk",
+      "Humble Old Man",
+      "Custodian",
       "Silent Old Man",
       "Anxious Old Man",
       "Old Clerk",
@@ -18174,12 +18274,14 @@
   },
   "char_124_kroos_1": {
     "speakerNames": [
+      "Ashley",
       "Kroos"
     ],
     "searchNames": [
+      "Ashley",
       "Kroos"
     ],
-    "displayName": "Kroos"
+    "displayName": "Ashley"
   },
   "avg_npc_014": {
     "speakerNames": [
@@ -20940,12 +21042,14 @@
   },
   "avg_npc_1258_1": {
     "speakerNames": [
+      "Columbian Businessman B",
       "Elegant Woman"
     ],
     "searchNames": [
+      "Columbian Businessman B",
       "Elegant Woman"
     ],
-    "displayName": "Elegant Woman"
+    "displayName": "Columbian Businessman B"
   },
   "avg_136_hsguma_1": {
     "speakerNames": [
@@ -21983,22 +22087,26 @@
       "Noble A",
       "Noble Beneath Podium",
       "Jittery Noble",
-      "Unhappy Noble"
+      "Unhappy Noble",
+      "Harsh Noble"
     ],
     "searchNames": [
       "Noble A",
       "Noble Beneath Podium",
       "Jittery Noble",
-      "Unhappy Noble"
+      "Unhappy Noble",
+      "Harsh Noble"
     ],
     "displayName": "Noble A"
   },
   "avg_npc_1984_1": {
     "speakerNames": [
-      "Witte"
+      "Witte",
+      "Stranger"
     ],
     "searchNames": [
-      "Witte"
+      "Witte",
+      "Stranger"
     ],
     "displayName": "Witte"
   },
@@ -23166,11 +23274,13 @@
   "avg_1051_headb2_1": {
     "speakerNames": [
       "Zima",
-      "Antosha"
+      "Antosha",
+      "Leto"
     ],
     "searchNames": [
       "Zima",
-      "Antosha"
+      "Antosha",
+      "Leto"
     ],
     "displayName": "Zima"
   },
@@ -23178,12 +23288,14 @@
     "speakerNames": [
       "Ursine Police",
       "Sergo",
-      "Police Officer"
+      "Police Officer",
+      "Police"
     ],
     "searchNames": [
       "Ursine Police",
       "Sergo",
-      "Police Officer"
+      "Police Officer",
+      "Police"
     ],
     "displayName": "Ursine Police"
   },
@@ -23248,14 +23360,16 @@
       "'Sixteen Warriors' Thug A",
       "'Sixteen Warriors' Ruffian",
       "'Sixteen Warriors' Thug",
-      "'Sixteen Warriors' Thug D"
+      "'Sixteen Warriors' Thug D",
+      "Burglar"
     ],
     "searchNames": [
       "Hired Muscle",
       "'Sixteen Warriors' Thug A",
       "'Sixteen Warriors' Ruffian",
       "'Sixteen Warriors' Thug",
-      "'Sixteen Warriors' Thug D"
+      "'Sixteen Warriors' Thug D",
+      "Burglar"
     ],
     "displayName": "Hired Muscle"
   },
@@ -23361,14 +23475,18 @@
       "Varvara",
       "Ursine Professor",
       "Lamenting Citizen",
-      "Excited 'Councilor'"
+      "Excited 'Councilor'",
+      "Busy Passerby",
+      "Female Civilian"
     ],
     "searchNames": [
       "Haggard Worker",
       "Varvara",
       "Ursine Professor",
       "Lamenting Citizen",
-      "Excited 'Councilor'"
+      "Excited 'Councilor'",
+      "Busy Passerby",
+      "Female Civilian"
     ],
     "displayName": "Haggard Worker"
   },
@@ -23466,13 +23584,15 @@
       "Pavalo",
       "Ursine Citizens",
       "Worried Citizen",
-      "Yevsey?"
+      "Yevsey?",
+      "Anxious Citizen"
     ],
     "searchNames": [
       "Pavalo",
       "Ursine Citizens",
       "Worried Citizen",
-      "Yevsey?"
+      "Yevsey?",
+      "Anxious Citizen"
     ],
     "displayName": "Pavalo"
   },
@@ -23679,13 +23799,17 @@
       "Angry Servant",
       "Silent Servant",
       "Panicking Servant",
-      "Nervous Servant"
+      "Nervous Servant",
+      "Young Gentleman",
+      "Young Councilor"
     ],
     "searchNames": [
       "Angry Servant",
       "Silent Servant",
       "Panicking Servant",
-      "Nervous Servant"
+      "Nervous Servant",
+      "Young Gentleman",
+      "Young Councilor"
     ],
     "displayName": "Angry Servant"
   },
@@ -23758,12 +23882,14 @@
     "speakerNames": [
       "Friendly Worker",
       "Concerned Resident",
-      "Busy Worker"
+      "Busy Worker",
+      "'Mother'"
     ],
     "searchNames": [
       "Friendly Worker",
       "Concerned Resident",
-      "Busy Worker"
+      "Busy Worker",
+      "'Mother'"
     ],
     "displayName": "Friendly Worker"
   },
@@ -23833,11 +23959,27 @@
   "avg_4225_tanya_1": {
     "speakerNames": [
       "Tonya",
-      "Stern Soldier"
+      "Stern Soldier",
+      "Frightened Resident",
+      "Anxious Resident",
+      "'Mark'",
+      "Confused Man",
+      "Hesitant Woman",
+      "Girl Separated From Family",
+      "Grateful Resident",
+      "'Burglar'"
     ],
     "searchNames": [
       "Tonya",
-      "Stern Soldier"
+      "Stern Soldier",
+      "Frightened Resident",
+      "Anxious Resident",
+      "'Mark'",
+      "Confused Man",
+      "Hesitant Woman",
+      "Girl Separated From Family",
+      "Grateful Resident",
+      "'Burglar'"
     ],
     "displayName": "Tonya"
   },
@@ -23882,7 +24024,11 @@
       "Familiar Man",
       "Surprised Worker",
       "Driver",
-      "Feeble Resident"
+      "Feeble Resident",
+      "'Father'",
+      "'Little Tonya'",
+      "Tonya",
+      "'Mother' & 'Father'"
     ],
     "searchNames": [
       "Enthusiastic Worker",
@@ -23890,7 +24036,11 @@
       "Familiar Man",
       "Surprised Worker",
       "Driver",
-      "Feeble Resident"
+      "Feeble Resident",
+      "'Father'",
+      "'Little Tonya'",
+      "Tonya",
+      "'Mother' & 'Father'"
     ],
     "displayName": "Enthusiastic Worker"
   },
@@ -23917,11 +24067,17 @@
   "avg_npc_2226_1": {
     "speakerNames": [
       "Strange Man",
-      "Strange Patient"
+      "Strange Patient",
+      "Feeble Resident",
+      "'Nina'",
+      "'Mark'"
     ],
     "searchNames": [
       "Strange Man",
-      "Strange Patient"
+      "Strange Patient",
+      "Feeble Resident",
+      "'Nina'",
+      "'Mark'"
     ],
     "displayName": "Strange Man"
   },
@@ -24327,5 +24483,188 @@
       "Beagle"
     ],
     "displayName": "Beagle"
+  },
+  "avg_4229_aphris_1": {
+    "speakerNames": [
+      "Beagle",
+      "Lorenz",
+      "Staff Worker",
+      "Lorenz?"
+    ],
+    "searchNames": [
+      "Beagle",
+      "Lorenz",
+      "Staff Worker",
+      "Lorenz?"
+    ],
+    "displayName": "Beagle"
+  },
+  "avg_npc_2321_1": {
+    "speakerNames": [
+      "Gillian",
+      "Yana",
+      "Carmelo",
+      "Faint Voice",
+      "Barrero",
+      "Rotten Banana",
+      "Beagle",
+      "Sierra",
+      "Alva",
+      "Voice from the Phone",
+      "Kroos",
+      "Elderly Voice",
+      "Citizen A"
+    ],
+    "searchNames": [
+      "Gillian",
+      "Yana",
+      "Carmelo",
+      "Faint Voice",
+      "Barrero",
+      "Rotten Banana",
+      "Beagle",
+      "Sierra",
+      "Alva",
+      "Voice from the Phone",
+      "Kroos",
+      "Elderly Voice",
+      "Citizen A"
+    ],
+    "displayName": "Gillian"
+  },
+  "avg_npc_2324_1": {
+    "speakerNames": [
+      "Plantation Worker",
+      "Juan",
+      "Lorenz",
+      "Gillian",
+      "Vacant-Eyed Patient",
+      "Feeble Passenger"
+    ],
+    "searchNames": [
+      "Plantation Worker",
+      "Juan",
+      "Lorenz",
+      "Gillian",
+      "Vacant-Eyed Patient",
+      "Feeble Passenger"
+    ],
+    "displayName": "Plantation Worker"
+  },
+  "avg_npc_2322_1": {
+    "speakerNames": [
+      "True Bolívarian Guerrilla A",
+      "Lieutenant",
+      "Impatient Soldier",
+      "Composed Soldier",
+      "Angry Soldier",
+      "Cold Officer",
+      "True Bolívarian Soldier A"
+    ],
+    "searchNames": [
+      "True Bolívarian Guerrilla A",
+      "Lieutenant",
+      "Impatient Soldier",
+      "Composed Soldier",
+      "Angry Soldier",
+      "Cold Officer",
+      "True Bolívarian Soldier A"
+    ],
+    "displayName": "True Bolívarian Guerrilla A"
+  },
+  "avg_npc_2323_1": {
+    "speakerNames": [
+      "True Bolívarian Guerrilla B",
+      "Impatient Soldier",
+      "Indolent Soldier",
+      "Soldiers",
+      "Agitated Soldier",
+      "Despairing Soldier",
+      "Manuel",
+      "Angry Soldier",
+      "True Bolívarian Soldier B"
+    ],
+    "searchNames": [
+      "True Bolívarian Guerrilla B",
+      "Impatient Soldier",
+      "Indolent Soldier",
+      "Soldiers",
+      "Agitated Soldier",
+      "Despairing Soldier",
+      "Manuel",
+      "Angry Soldier",
+      "True Bolívarian Soldier B"
+    ],
+    "displayName": "True Bolívarian Guerrilla B"
+  },
+  "avg_4234_pedro_1": {
+    "speakerNames": [
+      "Rookie True Bolívarian Guerrilla",
+      "Lorenz",
+      "Gillian",
+      "Pedro",
+      "On-Duty Soldier"
+    ],
+    "searchNames": [
+      "Rookie True Bolívarian Guerrilla",
+      "Lorenz",
+      "Gillian",
+      "Pedro",
+      "On-Duty Soldier"
+    ],
+    "displayName": "Rookie True Bolívarian Guerrilla"
+  },
+  "avg_npc_2400_1": {
+    "speakerNames": [
+      "Hilario"
+    ],
+    "searchNames": [
+      "Hilario"
+    ],
+    "displayName": "Hilario"
+  },
+  "avg_npc_2325_1": {
+    "speakerNames": [
+      "Dull-Faced Patient"
+    ],
+    "searchNames": [
+      "Dull-Faced Patient"
+    ],
+    "displayName": "Dull-Faced Patient"
+  },
+  "avg_npc_2320_1": {
+    "speakerNames": [
+      "Dobermann"
+    ],
+    "searchNames": [
+      "Dobermann"
+    ],
+    "displayName": "Dobermann"
+  },
+  "avg_npc_2300_1": {
+    "speakerNames": [
+      "Janco",
+      "Dobermann"
+    ],
+    "searchNames": [
+      "Janco",
+      "Dobermann"
+    ],
+    "displayName": "Janco"
+  },
+  "avg_npc_602_1": {
+    "speakerNames": [
+      "Immature Voice",
+      "Quiet Voice",
+      "Dobermann",
+      "Aging Beckbeast"
+    ],
+    "searchNames": [
+      "Immature Voice",
+      "Quiet Voice",
+      "Dobermann",
+      "Aging Beckbeast"
+    ],
+    "displayName": "Immature Voice"
   }
 }

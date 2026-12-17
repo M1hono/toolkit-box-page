@@ -17,7 +17,10 @@
   "Carol": "avg_npc_003",
   "A Haggard Girl": "avg_npc_003",
   "Diner C": "avg_npc_003",
-  "Hesitant Woman": "avg_npc_003",
+  "Hesitant Woman": [
+    "avg_npc_003",
+    "avg_4225_tanya_1"
+  ],
   "'Gretel'": "avg_npc_003",
   "Immature Reporter": "avg_npc_003",
   "'Captain'": [
@@ -51,6 +54,7 @@
   ],
   "Boorish Man": "avg_npc_008",
   "Lu the Middle": "avg_npc_008",
+  "Hesitant Mercenary": "avg_npc_008",
   "Caravan Guard": "avg_npc_008",
   "Rusthammer Warriors": "avg_npc_008",
   "Attacker": [
@@ -98,6 +102,8 @@
     "avg_npc_008",
     "avg_npc_007"
   ],
+  "Joyful Ameeri Army Soldier": "avg_npc_008",
+  "Timid Ameeri Army Soldier": "avg_npc_008",
   "Young Mercenary": "avg_npc_008",
   "Bounty Hunter On Watch": "avg_npc_008",
   "Strong Bounter Hunter": "avg_npc_008",
@@ -165,6 +171,9 @@
   ],
   "Survivor A": "avg_npc_007",
   "Diminutive Mercenary": "avg_npc_007",
+  "Perplexed Ameeri Army Soldier": "avg_npc_007",
+  "Excited Ameeri Army Soldier": "avg_npc_007",
+  "Panicking Ameeri Army Soldier": "avg_npc_007",
   "Cruel Bounty Hunter": "avg_npc_007",
   "Chatty Bounty Hunter": "avg_npc_007",
   "Sullen Bounty Hunter": "avg_npc_007",
@@ -186,6 +195,13 @@
   ],
   "James the Worker": "avg_npc_005",
   "Elderly Villager": "avg_npc_005",
+  "Piura": "avg_npc_005",
+  "Tired Soldier": [
+    "avg_npc_005",
+    "avg_npc_1272_1",
+    "avg_npc_2232_1"
+  ],
+  "Marcin": "avg_npc_005",
   "Panic-stricken Shop Proprietor": "avg_npc_005",
   "Elderly Worker": "avg_npc_005",
   "Ordinary Infected B": "avg_npc_005",
@@ -387,7 +403,8 @@
   "Leto": [
     "char_194_rosali_1",
     "char_197_poca_1",
-    "avg_194_leto_1"
+    "avg_194_leto_1",
+    "avg_1051_headb2_1"
   ],
   "Rosalind": "char_194_rosali_1",
   "Beehunter & Leto": "char_194_rosali_1",
@@ -562,6 +579,7 @@
   ],
   "Office Operator": [
     "avg_npc_012",
+    "avg_npc_501_1",
     "avg_npc_090"
   ],
   "Operator Straightedge": "avg_npc_012",
@@ -578,7 +596,16 @@
     "char_181_flower_1",
     "avg_181_flower_1"
   ],
-  "Dobermann": "char_130_doberm_ex",
+  "Dobermann": [
+    "char_130_doberm_ex",
+    "avg_npc_2320_1",
+    "avg_npc_2300_1",
+    "avg_npc_602_1"
+  ],
+  "Custodian": [
+    "char_130_doberm_ex",
+    "avg_npc_1254_1"
+  ],
   "Reunion Caster": [
     "char_1011_wizard_1",
     "avg_npc_332_1"
@@ -644,6 +671,7 @@
     "avg_110_deepcl_1"
   ],
   "Charlie the Sproglet": "avg_npc_002",
+  "Citizen B": "avg_npc_002",
   "Lazy Community Resident": "avg_npc_002",
   "Community Electrician": "avg_npc_002",
   "Auctioning Sailor": "avg_npc_002",
@@ -800,7 +828,8 @@
     "avg_npc_223",
     "avg_npc_222",
     "avg_npc_200",
-    "avg_npc_524_1"
+    "avg_npc_524_1",
+    "avg_4229_aphris_1"
   ],
   "Security Guard": [
     "avg_npc_020",
@@ -1012,7 +1041,8 @@
     "avg_npc_241",
     "avg_npc_419_1",
     "avg_npc_2232_1",
-    "avg_npc_2240_1"
+    "avg_npc_2240_1",
+    "avg_npc_2322_1"
   ],
   "Angry NCO": "avg_npc_241",
   "Crumbling Soldier": [
@@ -1036,6 +1066,7 @@
     "avg_172_svrash_1"
   ],
   "Pretentious Man": "avg_npc_177",
+  "Columbian Businessman": "avg_npc_177",
   "Hughes": "avg_npc_177",
   "Adulating Noble": [
     "avg_npc_177",
@@ -1138,6 +1169,7 @@
   ],
   "General Storekeeper": "avg_npc_006",
   "Pasty-faced Gravedigger": "avg_npc_006",
+  "Numb Man": "avg_npc_006",
   "Caravan Trader": "avg_npc_006",
   "Ordinary Infected A": "avg_npc_006",
   "Worker Biting Toothpick": "avg_npc_006",
@@ -1561,6 +1593,7 @@
   "Anxious Villager": [
     "avg_npc_242",
     "avg_npc_797_1",
+    "avg_npc_165",
     "avg_npc_759_1"
   ],
   "Taran Citizen": "avg_npc_242",
@@ -1670,7 +1703,8 @@
     "char_373_lionhd",
     "avg_1021_kroos2_1",
     "avg_npc_144",
-    "char_124_kroos_1"
+    "char_124_kroos_1",
+    "avg_npc_2321_1"
   ],
   "Mr. Nothing": [
     "avg_npc_299_1",
@@ -1864,6 +1898,7 @@
   ],
   "Auditor": "avg_npc_223",
   "Kazimierzian Representative": "avg_npc_223",
+  "Coalition Government Representative": "avg_npc_223",
   "Witness": "avg_npc_223",
   "Snobby Official": "avg_npc_223",
   "Researcher": [
@@ -1902,7 +1937,10 @@
     "avg_npc_1553_1",
     "avg_npc_2170_1"
   ],
-  "Voice from the Phone": "avg_npc_223",
+  "Voice from the Phone": [
+    "avg_npc_223",
+    "avg_npc_2321_1"
+  ],
   "City Council Administrator": "avg_npc_223",
   "Professor's Assistant": "avg_npc_223",
   "Retained Lawyer": "avg_npc_223",
@@ -2057,6 +2095,11 @@
   ],
   "Pondering Follower": "avg_npc_001",
   "Weary-eyed Gravedigger": "avg_npc_001",
+  "Frightened Passenger": "avg_npc_001",
+  "Citizen A": [
+    "avg_npc_001",
+    "avg_npc_2321_1"
+  ],
   "Tired Worker": "avg_npc_001",
   "Spirited Worker": "avg_npc_001",
   "Discouraged Worker": "avg_npc_001",
@@ -2190,6 +2233,7 @@
   "Gentle Villager": "avg_npc_072",
   "Worried Villager": [
     "avg_npc_072",
+    "avg_npc_165",
     "avg_npc_163"
   ],
   "Zumama": "char_416_zumama_1",
@@ -2203,6 +2247,7 @@
     "avg_npc_073",
     "avg_npc_278_1"
   ],
+  "Tribeswoman": "avg_npc_073",
   "Utage": [
     "char_337_utage_1",
     "char_337_utage_summer_1",
@@ -2240,6 +2285,7 @@
   "Servant": [
     "avg_npc_004",
     "avg_npc_269",
+    "avg_npc_093",
     "avg_npc_1982_1"
   ],
   "Noble's Mercenary": "avg_npc_217",
@@ -2299,6 +2345,7 @@
   "Stoic-Looking Noble": "avg_npc_493_1",
   "Nitpicking Critic": "avg_npc_493_1",
   "Calm Noble": "avg_npc_493_1",
+  "Wavering Warlord": "avg_npc_493_1",
   "Musician": "avg_npc_493_1",
   "Older Noble": "avg_npc_493_1",
   "Urtican Subject?": "avg_npc_493_1",
@@ -2394,6 +2441,7 @@
   "Male & Female Tourist": "avg_npc_201",
   "Startled Male Tourist": "avg_npc_201",
   "Terrified Male Tourist": "avg_npc_201",
+  "Male Civilian": "avg_npc_201",
   "Sly Stranger": "avg_npc_201",
   "Arrogant Youth": "avg_npc_201",
   "Mysterious Person": "avg_npc_201",
@@ -2408,6 +2456,11 @@
   "Excited Female Tourist": "avg_npc_202",
   "Startled Female Tourist": "avg_npc_202",
   "Terrified Female Tourist": "avg_npc_202",
+  "Female Civilian": [
+    "avg_npc_202",
+    "avg_npc_2175_1"
+  ],
+  "Terrified Civilian": "avg_npc_202",
   "Excited Tourist": [
     "avg_npc_202",
     "avg_npc_524_1",
@@ -2486,6 +2539,8 @@
   "Quick-witted Pancho Subordinate": "avg_npc_193",
   "Alert Pancho Subordinate": "avg_npc_193",
   "Captain's Subordinate": "avg_npc_193",
+  "Tacito": "avg_npc_193",
+  "Tacito and Barrow": "avg_npc_193",
   "Bulky Soldier": "avg_npc_193",
   "Shrewd Soldier": "avg_npc_193",
   "Bolívarian Serviceman A": "avg_npc_193",
@@ -2736,7 +2791,11 @@
     "avg_npc_082",
     "avg_npc_1973_1"
   ],
-  "Impatient Soldier": "avg_npc_082",
+  "Impatient Soldier": [
+    "avg_npc_082",
+    "avg_npc_2322_1",
+    "avg_npc_2323_1"
+  ],
   "Excited Voice": "avg_npc_082",
   "Nervous Soldier": [
     "avg_npc_082",
@@ -3397,6 +3456,7 @@
     "avg_npc_081",
     "avg_npc_1260_1"
   ],
+  "Jose": "avg_npc_081",
   "Ursus Farmer": "avg_npc_081",
   "Senile Old Man": "avg_npc_081",
   "Scornful 'Councilor'": "avg_npc_081",
@@ -3404,7 +3464,10 @@
     "avg_npc_081",
     "avg_npc_499_1"
   ],
-  "Stranger": "avg_npc_081",
+  "Stranger": [
+    "avg_npc_081",
+    "avg_npc_1984_1"
+  ],
   "Muscular Man": [
     "avg_npc_081",
     "avg_npc_305_1",
@@ -3489,6 +3552,7 @@
   "Scarred Pioneer": "avg_npc_534_1",
   "Flustered Pioneer": "avg_npc_534_1",
   "Suspicious Liberi": "avg_npc_523_1",
+  "Columbian Vendor": "avg_npc_523_1",
   "Frivolous Columbian": "avg_npc_523_1",
   "Cheerful Columbian": "avg_npc_523_1",
   "Reporter B": "avg_npc_523_1",
@@ -3566,7 +3630,10 @@
   "Street Passerby": "avg_npc_304_1",
   "Panicked Passerby": "avg_npc_304_1",
   "Umbrella Girl": "avg_npc_304_1",
-  "Busy Passerby": "avg_npc_304_1",
+  "Busy Passerby": [
+    "avg_npc_304_1",
+    "avg_npc_2175_1"
+  ],
   "Ashen-faced Woman": "avg_npc_304_1",
   "Yin": "avg_npc_304_1",
   "Dai Pai Dong Waiter": "avg_npc_304_1",
@@ -3666,7 +3733,9 @@
   "Beagle": [
     "char_122_beagle_1",
     "avg_npc_971_1",
-    "avg_122_beagle_1"
+    "avg_122_beagle_1",
+    "avg_4229_aphris_1",
+    "avg_npc_2321_1"
   ],
   "Fang & Beagle": "char_122_beagle_1",
   "Lava & Hibiscus": "char_121_lava_1",
@@ -3968,6 +4037,9 @@
   "Wary Villager": "avg_npc_165",
   "Impatient Villager": "avg_npc_165",
   "Sargonian": "avg_npc_165",
+  "Hungry Refugee": "avg_npc_165",
+  "Timid Refugee": "avg_npc_165",
+  "Relieved Villager": "avg_npc_165",
   "Sargonian Janissary": "avg_npc_165",
   "Stoic Sister": "avg_npc_370_1",
   "Panicked Nun": "avg_npc_370_1",
@@ -4020,6 +4092,8 @@
   "Black Market Merchant": "avg_npc_164",
   "Swept-Up Trader": "avg_npc_164",
   "Swept-Up Trader?": "avg_npc_164",
+  "Escaping Refugee": "avg_npc_164",
+  "Joyful Villager": "avg_npc_164",
   "Arrogant Merchant": "avg_npc_164",
   "Vengeful Merchant": "avg_npc_164",
   "Dispirited Straggler": "avg_npc_164",
@@ -4038,6 +4112,8 @@
   "Savra Girl": "avg_npc_163",
   "Aisha": "avg_npc_163",
   "Telara": "avg_npc_163",
+  "Chief": "avg_npc_163",
+  "Tribespeople": "avg_npc_163",
   "Grimed Woman": "avg_npc_163",
   "Anum": "avg_npc_163",
   "Picale": "avg_npc_159_1",
@@ -4596,6 +4672,10 @@
     "avg_npc_1976_1"
   ],
   "Panicked Woman": "avg_npc_418_1",
+  "Plantation Worker": [
+    "avg_npc_418_1",
+    "avg_npc_2324_1"
+  ],
   "Earl's Attendant": "avg_npc_418_1",
   "Exemplar Nurse": "avg_npc_418_1",
   "Sanatorium Patient": "avg_npc_418_1",
@@ -4807,6 +4887,7 @@
   ],
   "Liz?": "avg_179_cgbird_1",
   "'Daughter'": "avgnew_147_shining_1",
+  "Lucia": "avg_1036_fang2_1",
   "Væla": [
     "avg_npc_1296_1",
     "avg_npc_2048_1",
@@ -4877,6 +4958,7 @@
   "Anguished Man": "avg_npc_600_1",
   "Mysterious Man": "avg_npc_1663_1",
   "Paryaqaqa": "avg_npc_1663_1",
+  "Independent Explorer?": "avg_npc_1663_1",
   "Lateran Commando": "avg_npc_371_1",
   "Young Lateran Commando": "avg_npc_371_1",
   "Pontifica Cohors Member A": "avg_npc_371_1",
@@ -5805,6 +5887,10 @@
   "Guileful Gangster": "avg_npc_1044_1",
   "Nervous Assassin": "avg_npc_1044_1",
   "Young Man With Bruised Face": "avg_npc_1044_1",
+  "Carmelo": [
+    "avg_npc_1042_1",
+    "avg_npc_2321_1"
+  ],
   "Irritable Woman": [
     "avg_npc_1042_1",
     "avg_npc_1043_1"
@@ -5815,7 +5901,8 @@
   "Relaxed Assassin": "avg_npc_1042_1",
   "Anxious Resident": [
     "avg_npc_1043_1",
-    "avg_npc_1752_1"
+    "avg_npc_1752_1",
+    "avg_4225_tanya_1"
   ],
   "Gentle Female Voice": "avg_npc_1043_1",
   "Helpless Plate Resident": "avg_npc_1043_1",
@@ -6068,6 +6155,7 @@
   "Grateful Villager": "avg_4125_rdoc_1",
   "Miłosz": "avg_npc_1213_1",
   "Diaz": "avg_npc_1214_1",
+  "Apathetic Soldier": "avg_npc_1271_1",
   "Commanding Officer": "avg_npc_1271_1",
   "Bewildered Soldier": "avg_npc_1271_1",
   "Alert Soldier": [
@@ -6107,10 +6195,6 @@
   "Harsh Officer": "avg_npc_1272_1",
   "Slacking Officer": "avg_npc_1272_1",
   "Cowardly Soldier": "avg_npc_1272_1",
-  "Tired Soldier": [
-    "avg_npc_1272_1",
-    "avg_npc_2232_1"
-  ],
   "Worn-Out Soldier": "avg_npc_1272_1",
   "Spooked Soldier": "avg_npc_1272_1",
   "Grumbling Soldier": [
@@ -6155,6 +6239,7 @@
   "Community Guard": "avg_npc_1215_1",
   "Pelirrojo": "avg_npc_1215_1",
   "Street Sculptor": "avg_npc_1215_1",
+  "Coalition Army Officer": "avg_npc_1216_1",
   "Armed Soldier": "avg_npc_1216_1",
   "Elderly Woman": [
     "avg_npc_093",
@@ -6169,6 +6254,8 @@
   "Grandmother": "avg_npc_093",
   "Ursus Civilian": "avg_npc_093",
   "Sani": "avg_npc_093",
+  "Lucina": "avg_npc_093",
+  "'Lucina'": "avg_npc_093",
   "Button Shop Tailor": "avg_npc_093",
   "Slacking Soldier": "avg_npc_1273_1",
   "Timid Slave": "avg_npc_1305_1",
@@ -6223,7 +6310,8 @@
   ],
   "'Father'": [
     "avg_npc_654_1",
-    "avg_npc_1940_1"
+    "avg_npc_1940_1",
+    "avg_npc_2227_1"
   ],
   "Qui'sartuštaj": "avg_npc_654_1",
   "Julie": "avg_npc_1299_1",
@@ -6382,6 +6470,8 @@
   "Ajazi and Ajani": "avg_npc_1485_1",
   "Ingratiating Employee": "avg_npc_1485_1",
   "Dazed Businessman": "avg_npc_1256_1",
+  "Columbian Businessman A": "avg_npc_1256_1",
+  "Agitated Plantation Owner": "avg_npc_1256_1",
   "Bejeweled Man": "avg_npc_1256_1",
   "Flustered Clerk": "avg_npc_1256_1",
   "Excited Merchant": "avg_npc_1256_1",
@@ -6478,6 +6568,7 @@
   "Eliseo": "avg_487_bobb_1",
   "Percival": "avg_npc_864_1",
   "Feline Woman": "avg_npc_864_1",
+  "DOD Investigator": "avg_npc_1259_1",
   "Unperturbed Official": "avg_npc_1259_1",
   "Tired Staff": "avg_npc_1259_1",
   "Glorious Shield Spokesman": "avg_npc_1259_1",
@@ -6869,6 +6960,8 @@
   "Decrepit Old Man": "avg_npc_1254_1",
   "Martin Barn": "avg_npc_1254_1",
   "Ian": "avg_npc_1254_1",
+  "Mountain Folk": "avg_npc_1254_1",
+  "Humble Old Man": "avg_npc_1254_1",
   "Anxious Old Man": "avg_npc_1254_1",
   "Old Clerk": "avg_npc_1254_1",
   "Callisto": "avg_npc_1254_1",
@@ -7099,6 +7192,7 @@
     "avg_npc_2101_1"
   ],
   "Catapult & Spot & Midnight": "char_283_midn_1",
+  "Ashley": "char_124_kroos_1",
   "Rusthammer Member Boone": "avg_npc_014",
   "ReUni N MemBr": "avg_npc_014",
   "ReUMmbr? N;E? OE": "avg_npc_014",
@@ -7434,6 +7528,7 @@
   "No-Longer-Curious Operator E": "char_002_amiya_1",
   "No-Longer-Curious Operator F": "char_002_amiya_1",
   "Another Girl's Voice": "char_002_amiya_1",
+  "Columbian Businessman B": "avg_npc_1258_1",
   "Detective": "avg_npc_1898_1",
   "Detective Koretou": "avg_npc_1898_1",
   "Officer on Patrol": [
@@ -7556,7 +7651,10 @@
   "Mutsumis": "avg_4183_mortis_1",
   "Mutsumi's Mother": "avg_npc_1939_1",
   "Mother & Father": "avg_npc_1940_1",
-  "'Mother'": "avg_npc_1941_1",
+  "'Mother'": [
+    "avg_npc_1941_1",
+    "avg_npc_2228_1"
+  ],
   "Windscoot": "avg_445_wscoot_1",
   "Town Chief": "avg_npc_1641_1",
   "Aunt Wen": "avg_npc_1641_1",
@@ -7669,7 +7767,11 @@
     "avg_npc_1976_1",
     "avg_npc_2249_1"
   ],
-  "Angry Soldier": "avg_npc_1976_1",
+  "Angry Soldier": [
+    "avg_npc_1976_1",
+    "avg_npc_2322_1",
+    "avg_npc_2323_1"
+  ],
   "Fourth Army Soldier": "avg_npc_1976_1",
   "Ursine Soldier": "avg_npc_1976_1",
   "Radioman": "avg_npc_1976_1",
@@ -7685,6 +7787,7 @@
   "Noble Beneath Podium": "avg_npc_1981_1",
   "Jittery Noble": "avg_npc_1981_1",
   "Unhappy Noble": "avg_npc_1981_1",
+  "Harsh Noble": "avg_npc_1981_1",
   "Jailed Worker": "avg_npc_1979_1",
   "Excited Worker": "avg_npc_1979_1",
   "Friendly Worker": [
@@ -7878,6 +7981,7 @@
     "avg_npc_2170_1",
     "avg_npc_2176_1"
   ],
+  "Police": "avg_npc_2170_1",
   "Aloof Girl": "avg_4224_turdus_1",
   "Ukusik": "avg_4224_turdus_1",
   "Jailed Student": "avg_npc_2184_1",
@@ -7898,6 +8002,7 @@
   "'Sixteen Warriors' Ruffian": "avg_npc_2166_1",
   "'Sixteen Warriors' Thug": "avg_npc_2166_1",
   "'Sixteen Warriors' Thug D": "avg_npc_2166_1",
+  "Burglar": "avg_npc_2166_1",
   "Calm Noble Student": "avg_npc_2187_1",
   "Naum": "avg_npc_2187_1",
   "Symposium Member": [
@@ -7957,6 +8062,7 @@
   "Ursine Citizens": "avg_npc_2174_1",
   "Worried Citizen": "avg_npc_2174_1",
   "Yevsey?": "avg_npc_2174_1",
+  "Anxious Citizen": "avg_npc_2174_1",
   "Dazed Woman": "avg_npc_2172_1",
   "Felyne Artisan": [
     "avg_npc_751_1",
@@ -8006,6 +8112,8 @@
   "Silent Servant": "avg_npc_2169_1",
   "Panicking Servant": "avg_npc_2169_1",
   "Nervous Servant": "avg_npc_2169_1",
+  "Young Gentleman": "avg_npc_2169_1",
+  "Young Councilor": "avg_npc_2169_1",
   "Distant Voice": "avg_188_helage_1",
   "Solemn Soldier": "avg_188_helage_1",
   "Strange Patient": [
@@ -8013,7 +8121,10 @@
     "avg_npc_2226_1"
   ],
   "Serious Student": "avg_npc_2246_1",
-  "Faint Voice": "avg_npc_2246_1",
+  "Faint Voice": [
+    "avg_npc_2246_1",
+    "avg_npc_2321_1"
+  ],
   "Surprised Vagrant": "avg_npc_2259_1",
   "Friendly Vagrant": "avg_npc_2260_1",
   "Frantic Infected": "avg_npc_2260_1",
@@ -8041,8 +8152,18 @@
   ],
   "Tonya": [
     "avg_4225_tanya_1",
+    "avg_npc_2227_1",
     "avg_npc_2222_1"
   ],
+  "Frightened Resident": "avg_4225_tanya_1",
+  "'Mark'": [
+    "avg_4225_tanya_1",
+    "avg_npc_2226_1"
+  ],
+  "Confused Man": "avg_4225_tanya_1",
+  "Girl Separated From Family": "avg_4225_tanya_1",
+  "Grateful Resident": "avg_4225_tanya_1",
+  "'Burglar'": "avg_4225_tanya_1",
   "Honest Soldier & Calm Youth": "avg_npc_2225_1",
   "'Tulin'": "avg_npc_2225_1",
   "Milana": "avg_npc_2225_1",
@@ -8055,9 +8176,15 @@
   "Enthusiastic Resident": "avg_npc_2227_1",
   "Familiar Man": "avg_npc_2227_1",
   "Surprised Worker": "avg_npc_2227_1",
-  "Feeble Resident": "avg_npc_2227_1",
+  "Feeble Resident": [
+    "avg_npc_2227_1",
+    "avg_npc_2226_1"
+  ],
+  "'Little Tonya'": "avg_npc_2227_1",
+  "'Mother' & 'Father'": "avg_npc_2227_1",
   "Gentle 'Councilor'": "avg_npc_2248_1",
   "Gentle Youth": "avg_npc_2248_1",
+  "'Nina'": "avg_npc_2226_1",
   "Nadezhda": "avg_npc_2222_1",
   "Elegant Voice": "avg_npc_2247_1",
   "Rowdy Soldier": [
@@ -8122,5 +8249,45 @@
   "Yoshitsune": "avg_4215_buddyd_1",
   "Impatient Hunter": "avg_1048_orchd2_1",
   "Calm Hunter": "avg_1048_orchd2_1",
-  "Wild Beasts": "avg_npc_2112_1"
+  "Wild Beasts": "avg_npc_2112_1",
+  "Lorenz": [
+    "avg_4229_aphris_1",
+    "avg_npc_2324_1",
+    "avg_4234_pedro_1"
+  ],
+  "Lorenz?": "avg_4229_aphris_1",
+  "Gillian": [
+    "avg_npc_2321_1",
+    "avg_npc_2324_1",
+    "avg_4234_pedro_1"
+  ],
+  "Yana": "avg_npc_2321_1",
+  "Barrero": "avg_npc_2321_1",
+  "Rotten Banana": "avg_npc_2321_1",
+  "Sierra": "avg_npc_2321_1",
+  "Alva": "avg_npc_2321_1",
+  "Elderly Voice": "avg_npc_2321_1",
+  "Juan": "avg_npc_2324_1",
+  "Vacant-Eyed Patient": "avg_npc_2324_1",
+  "Feeble Passenger": "avg_npc_2324_1",
+  "True Bolívarian Guerrilla A": "avg_npc_2322_1",
+  "Lieutenant": "avg_npc_2322_1",
+  "Cold Officer": "avg_npc_2322_1",
+  "True Bolívarian Soldier A": "avg_npc_2322_1",
+  "True Bolívarian Guerrilla B": "avg_npc_2323_1",
+  "Indolent Soldier": "avg_npc_2323_1",
+  "Soldiers": "avg_npc_2323_1",
+  "Agitated Soldier": "avg_npc_2323_1",
+  "Despairing Soldier": "avg_npc_2323_1",
+  "Manuel": "avg_npc_2323_1",
+  "True Bolívarian Soldier B": "avg_npc_2323_1",
+  "Rookie True Bolívarian Guerrilla": "avg_4234_pedro_1",
+  "Pedro": "avg_4234_pedro_1",
+  "On-Duty Soldier": "avg_4234_pedro_1",
+  "Hilario": "avg_npc_2400_1",
+  "Dull-Faced Patient": "avg_npc_2325_1",
+  "Janco": "avg_npc_2300_1",
+  "Immature Voice": "avg_npc_602_1",
+  "Quiet Voice": "avg_npc_602_1",
+  "Aging Beckbeast": "avg_npc_602_1"
 }

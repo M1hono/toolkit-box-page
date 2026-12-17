@@ -15295,6 +15295,66 @@
       }
     }
   },
+  "306500": {
+    "id": 306500,
+    "collectionNo": 488,
+    "name": "ジャンヌ・ダルク・オルタ・サンタ",
+    "ruby": "ジャンヌ・ダルク・オルタ・サンタ",
+    "className": "lancer",
+    "rarity": 5,
+    "imageData": {
+      "charaFigures": {
+        "ascension": {
+          "1": "https://static.atlasacademy.io/JP/CharaFigure/3065000/3065000_merged.png",
+          "2": "https://static.atlasacademy.io/JP/CharaFigure/3065001/3065001_merged.png",
+          "3": "https://static.atlasacademy.io/JP/CharaFigure/3065002/3065002_merged.png"
+        },
+        "costume": {
+          "306530": "https://static.atlasacademy.io/JP/CharaFigure/3065300/3065300_merged.png"
+        },
+        "story": {}
+      },
+      "faceCoordinates": {
+        "3065000": {
+          "id": 3065000,
+          "faceX": 868,
+          "faceY": 219,
+          "scale": 1
+        },
+        "3065001": {
+          "id": 3065001,
+          "faceX": 903,
+          "faceY": 136,
+          "scale": 1
+        },
+        "3065002": {
+          "id": 3065002,
+          "faceX": 878,
+          "faceY": 143,
+          "scale": 1
+        },
+        "3065300": {
+          "id": 3065300,
+          "faceX": 852,
+          "faceY": 156,
+          "scale": 1
+        }
+      }
+    },
+    "extraAssets": {
+      "charaFigure": {
+        "ascension": {
+          "1": "https://static.atlasacademy.io/JP/CharaFigure/3065000/3065000_merged.png",
+          "2": "https://static.atlasacademy.io/JP/CharaFigure/3065001/3065001_merged.png",
+          "3": "https://static.atlasacademy.io/JP/CharaFigure/3065002/3065002_merged.png"
+        },
+        "costume": {
+          "306530": "https://static.atlasacademy.io/JP/CharaFigure/3065300/3065300_merged.png"
+        },
+        "story": {}
+      }
+    }
+  },
   "400100": {
     "id": 400100,
     "collectionNo": 23,
@@ -25364,6 +25424,56 @@
         "story": {
           "1098364500": "https://static.atlasacademy.io/JP/CharaFigure/1098364500/1098364500_merged.png"
         }
+      }
+    }
+  },
+  "506100": {
+    "id": 506100,
+    "collectionNo": 489,
+    "name": "天草四郎〔サンタ〕",
+    "ruby": "アマクサシロウ〔サンタ〕",
+    "className": "caster",
+    "rarity": 4,
+    "imageData": {
+      "charaFigures": {
+        "ascension": {
+          "1": "https://static.atlasacademy.io/JP/CharaFigure/5061000/5061000_merged.png",
+          "2": "https://static.atlasacademy.io/JP/CharaFigure/5061001/5061001_merged.png",
+          "3": "https://static.atlasacademy.io/JP/CharaFigure/5061002/5061002_merged.png"
+        },
+        "costume": {},
+        "story": {}
+      },
+      "faceCoordinates": {
+        "5061000": {
+          "id": 5061000,
+          "faceX": 386,
+          "faceY": 165,
+          "scale": 1
+        },
+        "5061001": {
+          "id": 5061001,
+          "faceX": 386,
+          "faceY": 165,
+          "scale": 1
+        },
+        "5061002": {
+          "id": 5061002,
+          "faceX": 386,
+          "faceY": 165,
+          "scale": 1
+        }
+      }
+    },
+    "extraAssets": {
+      "charaFigure": {
+        "ascension": {
+          "1": "https://static.atlasacademy.io/JP/CharaFigure/5061000/5061000_merged.png",
+          "2": "https://static.atlasacademy.io/JP/CharaFigure/5061001/5061001_merged.png",
+          "3": "https://static.atlasacademy.io/JP/CharaFigure/5061002/5061002_merged.png"
+        },
+        "costume": {},
+        "story": {}
       }
     }
   },
