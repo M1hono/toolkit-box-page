@@ -43914,5 +43914,28 @@
         "story": {}
       }
     }
+  },
+  "9947530": {
+    "id": 9947530,
+    "collectionNo": 460,
+    "name": "马里斯·迦勒底亚斯",
+    "ruby": "-",
+    "className": "beastVII",
+    "rarity": 0,
+    "imageData": {
+      "charaFigures": {
+        "ascension": {},
+        "costume": {},
+        "story": {}
+      },
+      "faceCoordinates": {}
+    },
+    "extraAssets": {
+      "charaFigure": {
+        "ascension": {},
+        "costume": {},
+        "story": {}
+      }
+    }
   }
 }
