@@ -25441,7 +25441,9 @@
           "2": "https://static.atlasacademy.io/JP/CharaFigure/5061001/5061001_merged.png",
           "3": "https://static.atlasacademy.io/JP/CharaFigure/5061002/5061002_merged.png"
         },
-        "costume": {},
+        "costume": {
+          "506130": "https://static.atlasacademy.io/JP/CharaFigure/5061300/5061300_merged.png"
+        },
         "story": {}
       },
       "faceCoordinates": {
@@ -25462,6 +25464,12 @@
           "faceX": 386,
           "faceY": 165,
           "scale": 1
+        },
+        "5061300": {
+          "id": 5061300,
+          "faceX": 387,
+          "faceY": 165,
+          "scale": 1
         }
       }
     },
@@ -25472,7 +25480,9 @@
           "2": "https://static.atlasacademy.io/JP/CharaFigure/5061001/5061001_merged.png",
           "3": "https://static.atlasacademy.io/JP/CharaFigure/5061002/5061002_merged.png"
         },
-        "costume": {},
+        "costume": {
+          "506130": "https://static.atlasacademy.io/JP/CharaFigure/5061300/5061300_merged.png"
+        },
         "story": {}
       }
     }
