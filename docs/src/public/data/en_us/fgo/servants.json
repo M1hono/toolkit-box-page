@@ -21682,6 +21682,12 @@
           "faceX": 375,
           "faceY": 159,
           "scale": 1
+        },
+        "1098311700": {
+          "id": 1098311700,
+          "faceX": 378,
+          "faceY": 163,
+          "scale": 1
         }
       }
     },
@@ -32651,6 +32657,12 @@
           "faceY": 0,
           "scale": 1
         },
+        "1098259950": {
+          "id": 1098259950,
+          "faceX": 0,
+          "faceY": 0,
+          "scale": 1
+        },
         "1098266600": {
           "id": 1098266600,
           "faceX": 387,
@@ -37772,6 +37784,18 @@
           "faceX": 331,
           "faceY": 162,
           "scale": 1
+        },
+        "1098312000": {
+          "id": 1098312000,
+          "faceX": 389,
+          "faceY": 155,
+          "scale": 1
+        },
+        "1098312100": {
+          "id": 1098312100,
+          "faceX": 0,
+          "faceY": 0,
+          "scale": 1
         }
       }
     },
@@ -40027,6 +40051,122 @@
         "costume": {},
         "story": {
           "1098310400": "https://static.atlasacademy.io/NA/CharaFigure/1098310400/1098310400_merged.png"
+        }
+      }
+    }
+  },
+  "2800900": {
+    "id": 2800900,
+    "collectionNo": 431,
+    "name": "Phantasmoon",
+    "ruby": "Phantasmoon",
+    "className": "pretender",
+    "rarity": 5,
+    "imageData": {
+      "charaFigures": {
+        "ascension": {
+          "1": "https://static.atlasacademy.io/NA/CharaFigure/28009000/28009000_merged.png",
+          "2": "https://static.atlasacademy.io/NA/CharaFigure/28009001/28009001_merged.png",
+          "3": "https://static.atlasacademy.io/NA/CharaFigure/28009002/28009002_merged.png"
+        },
+        "costume": {},
+        "story": {
+          "1098311400": "https://static.atlasacademy.io/NA/CharaFigure/1098311400/1098311400_merged.png",
+          "1098311401": "https://static.atlasacademy.io/NA/CharaFigure/1098311401/1098311401_merged.png",
+          "1098311402": "https://static.atlasacademy.io/NA/CharaFigure/1098311402/1098311402_merged.png",
+          "1098312300": "https://static.atlasacademy.io/NA/CharaFigure/1098312300/1098312300_merged.png",
+          "1098313200": "https://static.atlasacademy.io/NA/CharaFigure/1098313200/1098313200_merged.png",
+          "1098313210": "https://static.atlasacademy.io/NA/CharaFigure/1098313210/1098313210_merged.png",
+          "1098313220": "https://static.atlasacademy.io/NA/CharaFigure/1098313220/1098313220_merged.png",
+          "1098313230": "https://static.atlasacademy.io/NA/CharaFigure/1098313230/1098313230_merged.png"
+        }
+      },
+      "faceCoordinates": {
+        "28009000": {
+          "id": 28009000,
+          "faceX": 389,
+          "faceY": 165,
+          "scale": 1
+        },
+        "28009001": {
+          "id": 28009001,
+          "faceX": 402,
+          "faceY": 87,
+          "scale": 1
+        },
+        "28009002": {
+          "id": 28009002,
+          "faceX": 375,
+          "faceY": 158,
+          "scale": 1
+        },
+        "1098311400": {
+          "id": 1098311400,
+          "faceX": 389,
+          "faceY": 165,
+          "scale": 1
+        },
+        "1098311401": {
+          "id": 1098311401,
+          "faceX": 885,
+          "faceY": 158,
+          "scale": 1
+        },
+        "1098311402": {
+          "id": 1098311402,
+          "faceX": 887,
+          "faceY": 158,
+          "scale": 1
+        },
+        "1098312300": {
+          "id": 1098312300,
+          "faceX": 0,
+          "faceY": 0,
+          "scale": 1
+        },
+        "1098313200": {
+          "id": 1098313200,
+          "faceX": 373,
+          "faceY": 158,
+          "scale": 1
+        },
+        "1098313210": {
+          "id": 1098313210,
+          "faceX": 359,
+          "faceY": 163,
+          "scale": 1
+        },
+        "1098313220": {
+          "id": 1098313220,
+          "faceX": 356,
+          "faceY": 163,
+          "scale": 1
+        },
+        "1098313230": {
+          "id": 1098313230,
+          "faceX": 373,
+          "faceY": 158,
+          "scale": 1
+        }
+      }
+    },
+    "extraAssets": {
+      "charaFigure": {
+        "ascension": {
+          "1": "https://static.atlasacademy.io/NA/CharaFigure/28009000/28009000_merged.png",
+          "2": "https://static.atlasacademy.io/NA/CharaFigure/28009001/28009001_merged.png",
+          "3": "https://static.atlasacademy.io/NA/CharaFigure/28009002/28009002_merged.png"
+        },
+        "costume": {},
+        "story": {
+          "1098311400": "https://static.atlasacademy.io/NA/CharaFigure/1098311400/1098311400_merged.png",
+          "1098311401": "https://static.atlasacademy.io/NA/CharaFigure/1098311401/1098311401_merged.png",
+          "1098311402": "https://static.atlasacademy.io/NA/CharaFigure/1098311402/1098311402_merged.png",
+          "1098312300": "https://static.atlasacademy.io/NA/CharaFigure/1098312300/1098312300_merged.png",
+          "1098313200": "https://static.atlasacademy.io/NA/CharaFigure/1098313200/1098313200_merged.png",
+          "1098313210": "https://static.atlasacademy.io/NA/CharaFigure/1098313210/1098313210_merged.png",
+          "1098313220": "https://static.atlasacademy.io/NA/CharaFigure/1098313220/1098313220_merged.png",
+          "1098313230": "https://static.atlasacademy.io/NA/CharaFigure/1098313230/1098313230_merged.png"
         }
       }
     }
