@@ -5125,6 +5125,56 @@
       }
     }
   },
+  "106500": {
+    "id": 106500,
+    "collectionNo": 461,
+    "name": "领主洛格雷斯",
+    "ruby": "领主洛格雷斯",
+    "className": "saber",
+    "rarity": 5,
+    "imageData": {
+      "charaFigures": {
+        "ascension": {
+          "1": "https://static.atlasacademy.io/CN/CharaFigure/1065000/1065000_merged.png",
+          "2": "https://static.atlasacademy.io/CN/CharaFigure/1065001/1065001_merged.png",
+          "3": "https://static.atlasacademy.io/CN/CharaFigure/1065002/1065002_merged.png"
+        },
+        "costume": {},
+        "story": {}
+      },
+      "faceCoordinates": {
+        "1065000": {
+          "id": 1065000,
+          "faceX": 907,
+          "faceY": 158,
+          "scale": 1
+        },
+        "1065001": {
+          "id": 1065001,
+          "faceX": 366,
+          "faceY": 159,
+          "scale": 1
+        },
+        "1065002": {
+          "id": 1065002,
+          "faceX": 892,
+          "faceY": 170,
+          "scale": 1
+        }
+      }
+    },
+    "extraAssets": {
+      "charaFigure": {
+        "ascension": {
+          "1": "https://static.atlasacademy.io/CN/CharaFigure/1065000/1065000_merged.png",
+          "2": "https://static.atlasacademy.io/CN/CharaFigure/1065001/1065001_merged.png",
+          "3": "https://static.atlasacademy.io/CN/CharaFigure/1065002/1065002_merged.png"
+        },
+        "costume": {},
+        "story": {}
+      }
+    }
+  },
   "200100": {
     "id": 200100,
     "collectionNo": 11,
